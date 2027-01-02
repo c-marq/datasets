@@ -1,0 +1,46 @@
+# Data files for Data Wrangling with Python
+
+Load any file straight into a notebook:
+
+```python
+import pandas as pd
+
+base = "https://raw.githubusercontent.com/c-marq/datasets/main/data-wrangling/"
+df = pd.read_csv(base + "ramen-reviews.csv")
+```
+
+Please keep the credit line with any file you reuse.
+
+## Practice data made for teaching
+
+The rows do not describe real people, prices, products or events.
+
+| File | What it is | Credit |
+|---|---|---|
+| `avocado-sales.csv` | Weekly avocado prices and sales by market | Made from scratch. Market names are real places, every number is invented |
+| `ramen-reviews.csv` | Instant noodle reviews | Made from scratch. Brands are invented |
+| `basketball-shots.json`, `basketball-shots.csv`, `basketball-shots-cleaned.csv`, `basketball-player-points.csv`, `basketball-games.csv` | One season of an invented team | Made from scratch. League, teams and players are invented |
+| `laptop-listings.csv` | Laptops for sale in an invented marketplace | Made from scratch. Brands, models and prices are invented |
+| `student-exams-lookalike.csv` | Student scores and background | See credit 1 |
+| `cars-lookalike.csv`, `cars-lookalike-cleaned.csv` | Car specifications and prices | See credit 2 |
+| `heart-study-lookalike.csv`, `heart-study-lookalike.dta` | Heart patient study. Not for medical conclusions | See credit 3 |
+| `work-survey-lookalike.csv`, `work-survey-lookalike.dta`, `work-survey-lookalike-stata.zip` | Jobs, schooling, hours and ratings | See credit 4 |
+
+1. Data: synthetic rows modeled on Cortez, P. (2008). Student Performance [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5TG7T, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: new rows were sampled with SDV from a model of the original; nine columns were kept and renamed; some categories were merged; grades were multiplied by 5. This data does not describe real people.
+2. Synthetic look-alike built from: Schlimmer, J. (1985). Automobile [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5B01C. Licensed under CC BY 4.0. Changes: values resampled with SDV, model names invented, spelling errors added.
+3. Synthetic data modeled on: Heart Failure Clinical Records [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5Z89R. CC BY 4.0. Introductory paper: Chicco, D. and Jurman, G., BMC Medical Informatics and Decision Making 20, 16, https://doi.org/10.1186/s12911-020-1023-5. Changes: sex column removed, two columns renamed, new synthetic records sampled with SDV.
+4. Synthetic look-alike built from: Becker, B. & Kohavi, R. (1996). Adult [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5XW20. Licensed under CC BY 4.0. Changes: columns removed and renamed, labels reworded, rows with unknown jobs and three very small groups dropped, new rows sampled from the original's patterns, and three made-up rating columns added.
+
+## Public data
+
+| File | What it is | Terms and credit |
+|---|---|---|
+| `childhood-mortality.csv` | U.S. childhood death rates, 1900 to 2018 | Public domain, U.S. government. National Center for Health Statistics. NCHS - Childhood Mortality Rates. Data accessed January 1, 2027. Available from: https://data.cdc.gov/d/v6ab-adf5. File renamed, contents unchanged |
+| `penguins.csv` | Penguin measurements | CC0 1.0. Horst AM, Hill AP, Gorman KB (2020). palmerpenguins: Palmer Archipelago (Antarctica) penguin data. R package version 0.1.0. https://allisonhorst.github.io/palmerpenguins/. doi: 10.5281/zenodo.3960218 |
+| `florida-wildfires.sqlite` | Florida fires, 1992 to 2015, and yearly totals for every state | Free to use. Short, Karen C. 2017. Spatial wildfire occurrence data for the United States, 1992-2015 [FPA_FOD_20170508]. 4th Edition. Fort Collins, CO: Forest Service Research Data Archive. https://doi.org/10.2737/RDS-2013-0009.4. Changes: Florida records only, 12 columns kept and renamed, dates rewritten as YYYY-MM-DD, yearly state totals added |
+| `florida-wages-2018.xlsx`, `florida-wages-2018.zip` | Wages by occupation, May 2018 | Public domain, U.S. government. Source: U.S. Bureau of Labor Statistics, Occupational Employment Statistics, May 2018. Changes: Florida areas and national cross-industry rows only, first sheet renamed |
+| `thanksgiving-2015-poll-data.csv` | Thanksgiving 2015 survey | "Thanksgiving 2015 poll data" by FiveThirtyEight, https://github.com/fivethirtyeight/data/tree/master/thanksgiving-2015, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Unchanged |
+| `airport-claims-2002-2006.xlsx`, `airport-claims-2007-2009.xlsx`, `airport-claims-midterm.csv` | Passenger claims | Source: U.S. Department of Homeland Security, TSA Claims Data, https://www.dhs.gov/tsa-claims-data, accessed January 1, 2027. The page states no license. The two Excel files are renamed, contents unchanged. The midterm file keeps the complete rows from 2007 to 2009, with dates rewritten as YYYY-MM-DD |
+| `insurance-charges.csv` | 1,338 rows of yearly medical charges, no names. The records may be simulated, so don't draw conclusions about real people | Lantz, Brett. Machine Learning with R, Third Edition. Packt Publishing. insurance.csv from the publisher's code repository, https://github.com/PacktPublishing/Machine-Learning-with-R-Third-Edition, MIT License, Copyright (c) 2019 Packt. See `insurance-charges-LICENSE.txt`. File renamed, contents unchanged |
+| `GlobalAirportDatabase.txt` | 9,300 airports | The Global Airport Database, version 0.0.2, by Arash Partow, https://www.partow.net/miscellaneous/airportdatabase/, MIT License. See `GlobalAirportDatabase-LICENSE.txt` and `GlobalAirportDatabase-readme.txt` |
+| `cb_2024_us_state_20m.zip` | Map of U.S. states | Source: U.S. Census Bureau, 2024 Cartographic Boundary Files. Free to use with credit |

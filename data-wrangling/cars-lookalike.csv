@@ -1,0 +1,411 @@
+car_id,risk_rating,car_name,fuel_type,aspiration,num_doors,body_style,drive_wheels,engine_location,wheel_base,length,width,height,curb_weight,engine_type,num_cylinders,engine_size,fuel_system,bore,stroke,compression_ratio,horsepower,peak_rpm,city_mpg,highway_mpg,price
+1,0,alfa-romeo quessa,gas,std,two,hatchback,rwd,front,100.4,189.6,66.9,52.8,3582,ohcv,six,209,mpfi,3.63,3.35,9.4,184,5400,17,19,18450
+2,-1,alfa-romeo quessa,gas,std,two,convertible,rwd,front,107.9,188.2,66.5,55.1,3145,dohc,four,156,mpfi,3.76,3.45,8.6,134,4200,20,24,18650
+3,0,alfa-romeo quessa dl,gas,std,two,convertible,rwd,front,108.3,199.2,70.5,56.4,3081,dohc,four,151,mpfi,3.81,3.25,9.0,142,4800,21,27,28200
+4,0,alfa-romeo tavrin,gas,std,two,convertible,rwd,front,98.8,172.7,64.4,54.5,2560,dohc,four,121,mpfi,3.45,3.14,9.2,86,4500,26,32,10000
+5,1,alfa-romeo tavrin,gas,std,two,hatchback,rwd,front,98.4,177.8,67.7,50.2,3048,ohcv,six,181,mpfi,3.36,3.46,9.0,123,4800,19,22,15650
+6,-1,alfa-romeo tavrin dl,gas,std,two,convertible,rwd,front,115.6,204.9,68.9,59.1,3735,dohc,four,156,mpfi,3.82,3.45,8.5,155,4800,19,25,22500
+7,1,audi drennik,gas,std,four,sedan,fwd,front,99.1,176.7,66.9,57.3,2209,ohc,four,98,mpfi,3.18,3.11,9.0,85,5400,24,30,12450
+8,1,audi drennik,gas,std,two,sedan,fwd,front,98.4,176.2,65.0,50.6,2383,ohc,five,136,mpfi,3.07,3.69,9.0,100,5500,22,27,13950
+9,1,audi drennik,gas,std,four,wagon,fwd,front,99.1,186.5,68.4,52.6,3067,ohc,five,136,mpfi,3.14,3.57,7.6,134,5500,17,24,17200
+10,2,audi drennik,gas,turbo,two,hatchback,4wd,front,95.9,176.2,67.7,51.8,3049,ohc,five,136,mpfi,3.02,3.89,8.6,182,5800,17,23,21600
+11,1,audi drennik dl,gas,turbo,four,sedan,fwd,front,98.8,188.8,66.5,56.5,3095,ohc,five,136,mpfi,3.17,3.48,8.5,182,5000,19,26,27400
+12,2,audi drennik gl,gas,std,four,sedan,fwd,front,104.3,188.9,68.4,54.8,3175,ohc,five,183,mpfi,3.58,3.76,7.7,158,5000,16,22,32350
+13,-1,audi morvel,gas,std,four,sedan,fwd,front,110.0,177.8,67.2,59.1,2337,ohc,four,108,mpfi,3.38,2.97,9.0,70,4550,28,33,9950
+14,0,audi morvel,gas,std,two,sedan,fwd,front,98.7,169.0,65.5,55.7,2355,ohc,five,131,mpfi,3.15,3.49,9.0,87,5400,23,29,10000
+15,2,audi morvel,gas,turbo,two,hatchback,4wd,front,94.5,175.4,67.9,52.9,2921,ohc,five,136,mpfi,3.45,3.0,8.13,136,4800,18,21,12600
+16,0,audi morvel,gas,std,four,wagon,fwd,front,100.4,178.4,66.5,56.7,2814,ohc,five,136,mpfi,3.35,3.04,9.0,116,5500,17,18,16600
+17,1,audi morvel dl,gas,turbo,four,sedan,fwd,front,103.5,183.5,68.4,54.5,2930,ohc,five,136,mpfi,3.16,3.51,8.0,160,5000,19,24,17600
+18,-1,audi morvel gl,gas,std,four,sedan,4wd,front,109.1,199.5,68.4,56.1,3130,ohc,five,136,mpfi,3.27,3.22,8.5,111,5400,19,25,32200
+19,2,audi oskel,gas,std,four,sedan,4wd,front,95.9,176.6,65.7,54.1,2837,ohc,five,136,mpfi,3.34,3.17,8.5,115,5000,19,21,14950
+20,2,audi oskel dl,gas,std,four,sedan,fwd,front,97.0,176.6,68.4,52.0,2497,ohc,five,136,mpfi,3.17,3.41,9.4,145,5200,19,27,27750
+21,0,bmw kivaro,gas,std,two,sedan,rwd,front,108.8,191.7,68.4,56.3,3075,ohc,four,152,mpfi,3.84,3.28,8.5,110,4800,19,24,13400
+22,3,bmw kivaro,gas,std,four,sedan,rwd,front,96.3,172.0,65.4,53.0,2661,ohc,six,164,mpfi,3.19,3.43,9.0,116,5100,19,25,15250
+23,0,bmw kivaro dl,gas,std,four,sedan,rwd,front,107.9,198.9,68.4,56.1,3030,ohc,four,122,mpfi,3.3,3.47,9.0,112,5200,19,23,18150
+24,0,bmw kivaro dl,gas,std,two,sedan,rwd,front,114.2,199.9,70.9,54.3,3230,ohc,six,194,mpfi,3.52,3.32,7.78,145,4350,19,25,28200
+25,0,bmw kivaro gl,gas,std,four,sedan,rwd,front,98.4,186.6,66.5,55.7,2840,ohc,six,171,mpfi,3.36,3.22,9.3,145,5250,18,23,23550
+26,-1,bmw kivaro gt,gas,std,four,sedan,rwd,front,110.0,189.0,68.0,55.5,3230,ohc,six,181,mpfi,3.36,3.28,9.0,160,5500,17,22,34150
+27,0,bmw pellin,gas,std,four,sedan,rwd,front,105.8,188.8,66.1,59.6,3157,ohc,four,152,mpfi,3.82,3.31,9.0,116,4800,20,25,15400
+28,1,bmw pellin,gas,std,two,sedan,rwd,front,98.4,176.8,65.5,50.2,3010,ohc,six,181,mpfi,3.4,3.25,9.25,162,4800,17,24,17700
+29,-1,bmw pellin dl,gas,std,four,sedan,rwd,front,110.0,188.8,67.2,59.1,3061,ohc,six,152,mpfi,3.33,2.98,8.5,155,5500,16,19,18400
+30,-1,bmw pellin dl,gas,std,two,sedan,rwd,front,113.0,202.6,71.7,56.7,3756,ohc,six,258,mpfi,3.94,3.47,8.0,160,4150,17,22,30900
+31,0,bmw pellin gl,gas,std,four,sedan,rwd,front,109.8,195.4,71.4,54.5,3392,ohc,six,173,mpfi,3.27,3.35,9.0,160,5400,15,20,24500
+32,1,bmw ruzan,gas,std,four,sedan,rwd,front,104.3,177.8,68.3,50.6,2884,ohc,six,171,mpfi,3.49,3.08,9.4,145,5200,19,24,18000
+33,1,bmw ruzan,gas,std,two,sedan,rwd,front,101.6,187.0,68.4,55.7,3037,ohc,four,121,mpfi,3.76,2.74,9.4,114,4800,19,26,21000
+34,0,bmw ruzan dl,gas,std,four,sedan,rwd,front,107.9,199.0,71.4,54.9,3761,ohc,six,258,mpfi,3.94,3.72,8.0,160,4200,15,19,20100
+35,0,bmw ruzan dl,gas,std,two,sedan,rwd,front,109.1,192.7,67.9,56.1,3499,ohc,six,194,mpfi,3.52,3.32,8.91,152,5200,17,23,34150
+36,0,bmw ruzan gl,gas,std,four,sedan,rwd,front,114.2,201.6,68.8,55.7,3757,ohc,six,164,mpfi,3.51,2.82,7.67,156,5000,15,20,31600
+37,2,chevrolet nimbrel,gas,std,two,hatchback,fwd,front,93.6,157.3,63.2,50.8,1876,l,three,61,2bbl,2.94,3.08,9.4,52,5500,37,45,5200
+38,1,chevrolet nimbrel,gas,std,four,sedan,fwd,front,94.3,159.1,64.7,50.2,2275,ohc,four,146,2bbl,3.55,3.77,9.3,116,5400,26,32,8400
+39,2,chevrolet nimbrel dl,gas,std,two,hatchback,fwd,front,91.3,156.8,63.2,50.8,1890,ohc,four,90,2bbl,2.99,3.17,9.4,70,6000,31,38,7050
+40,0,chevrolet zorvane,gas,std,two,hatchback,fwd,front,94.5,157.3,63.6,55.7,1890,l,three,61,2bbl,2.96,2.91,9.0,56,5500,38,45,5150
+41,0,chevrolet zorvane,gas,std,four,sedan,fwd,front,93.1,157.3,63.8,52.0,1982,ohc,four,90,2bbl,3.28,2.62,9.5,68,5000,36,40,6650
+42,2,chevrolet zorvane dl,gas,std,two,hatchback,fwd,front,91.3,157.3,63.8,50.6,1968,ohc,four,97,2bbl,2.97,3.48,9.0,87,5400,31,37,6300
+43,3,dodge obrik,gas,std,four,sedan,fwd,front,93.1,157.3,63.6,52.0,1907,ohc,four,79,2bbl,3.08,2.69,9.0,68,5200,30,36,6700
+44,1,dodge obrik,gas,std,two,hatchback,fwd,front,93.7,164.6,64.0,55.5,2135,ohc,four,90,2bbl,3.16,2.91,9.0,65,5500,27,33,6950
+45,3,dodge obrik,gas,std,four,hatchback,fwd,front,93.7,166.3,65.0,54.1,2217,ohc,four,122,2bbl,3.32,3.56,7.5,88,5500,27,31,7800
+46,-1,dodge obrik,gas,std,four,wagon,fwd,front,107.9,186.6,66.1,55.8,2814,ohc,four,146,2bbl,3.52,3.67,9.0,95,5150,27,32,13800
+47,3,dodge obrik dl,gas,turbo,four,sedan,fwd,front,95.7,173.4,65.5,52.6,2366,ohc,four,98,mpfi,2.94,3.6,8.5,110,5400,24,29,7800
+48,0,dodge obrik dl,gas,turbo,two,hatchback,fwd,front,96.5,172.0,65.4,53.0,2380,ohc,four,120,mfi,3.33,3.42,9.0,143,5500,24,29,8950
+49,3,dodge obrik gl,gas,turbo,two,hatchback,fwd,front,93.7,159.1,64.9,50.6,2036,ohc,four,91,mpfi,2.94,3.32,8.3,113,5850,23,30,12350
+50,1,dodge tuvo,gas,std,four,sedan,fwd,front,93.7,157.3,63.8,55.9,1970,ohc,four,108,2bbl,3.32,3.04,8.7,73,5200,31,37,6800
+51,2,dodge tuvo,gas,std,two,hatchback,fwd,front,93.7,157.3,63.8,52.0,1908,ohc,four,92,2bbl,3.03,3.05,9.6,68,4800,37,43,7300
+52,0,dodge tuvo dl,gas,turbo,four,sedan,fwd,front,95.9,171.7,65.4,51.6,2307,ohc,four,122,mpfi,3.29,3.58,7.5,116,5000,27,32,9300
+53,2,dodge tuvo dl,gas,turbo,two,hatchback,fwd,front,96.0,170.7,65.4,53.4,2579,ohc,four,122,mpfi,3.47,3.27,7.0,114,5000,19,25,10700
+54,0,dodge wrenlo,gas,std,four,sedan,fwd,front,96.5,166.3,63.8,55.5,1876,ohc,four,98,2bbl,3.11,3.12,9.4,68,5250,38,43,5550
+55,3,dodge wrenlo,gas,std,four,hatchback,fwd,front,89.5,157.3,64.0,50.6,1894,ohc,four,98,2bbl,3.02,3.25,9.4,69,5000,37,43,6200
+56,3,dodge wrenlo,gas,std,two,hatchback,fwd,front,88.6,157.3,63.8,50.8,1953,ohc,four,90,2bbl,3.06,3.06,9.0,69,6000,25,30,6800
+57,-1,dodge wrenlo,gas,std,four,wagon,fwd,front,96.3,168.7,63.8,53.0,2024,ohc,four,108,2bbl,2.96,3.84,9.4,85,5000,31,37,7600
+58,2,dodge wrenlo dl,gas,std,four,sedan,fwd,front,94.5,157.3,63.8,51.6,1967,ohc,four,91,2bbl,3.09,3.1,9.5,62,5200,31,36,6950
+59,1,dodge wrenlo dl,gas,std,two,hatchback,fwd,front,97.2,168.8,65.2,52.8,2006,ohc,four,98,2bbl,3.05,3.37,8.18,70,5800,28,33,7300
+60,0,dodge wrenlo gl,gas,turbo,two,hatchback,fwd,front,97.2,171.7,65.4,55.1,2275,ohc,four,122,mfi,3.24,3.68,7.42,156,5650,26,29,11650
+61,1,honda hexlo,gas,std,two,hatchback,fwd,front,95.7,157.3,63.8,54.9,1951,ohc,four,90,1bbl,2.92,3.36,9.3,68,5900,36,41,6200
+62,2,honda hexlo,gas,std,four,sedan,fwd,front,98.8,172.0,66.3,51.6,2276,ohc,four,98,1bbl,3.07,3.3,9.0,70,5500,26,32,6700
+63,-1,honda hexlo,gas,std,four,wagon,fwd,front,96.9,168.3,65.2,53.3,2015,ohc,four,90,1bbl,3.21,2.72,9.5,69,5500,31,37,7300
+64,1,honda hexlo,gas,std,two,sedan,fwd,front,94.5,159.1,63.6,51.6,2022,ohc,four,121,2bbl,3.26,3.48,9.0,97,5200,27,35,7900
+65,2,honda hexlo dl,gas,std,two,hatchback,fwd,front,95.2,169.7,64.0,50.8,2395,ohc,four,109,1bbl,3.24,3.21,8.8,82,4800,24,29,6700
+66,1,honda hexlo dl,gas,std,four,sedan,fwd,front,93.8,168.8,64.0,54.3,2217,ohc,four,98,1bbl,3.03,3.48,8.5,84,5000,27,33,7600
+67,1,honda hexlo gl,gas,std,two,hatchback,fwd,front,97.0,168.8,65.2,50.5,2048,ohc,four,92,1bbl,3.03,3.17,9.4,70,5400,31,35,7350
+68,0,honda hexlo gl,gas,std,four,sedan,fwd,front,97.0,176.1,66.3,54.1,2686,ohc,four,121,1bbl,3.46,3.2,9.18,90,5200,23,29,10850
+69,0,honda hexlo gt,gas,std,two,hatchback,fwd,front,94.5,158.7,64.0,52.6,2038,ohc,four,91,1bbl,2.94,3.38,8.93,76,5800,25,31,8250
+70,1,honda hexlo sport,gas,std,two,hatchback,fwd,front,97.3,172.6,66.5,54.5,2424,ohc,four,111,1bbl,3.39,3.03,9.0,94,5400,24,29,12200
+71,0,honda mirrek,gas,std,two,hatchback,fwd,front,89.5,157.3,63.6,51.6,1875,ohc,four,90,1bbl,3.02,3.14,9.4,68,5500,37,43,6200
+72,0,honda mirrek,gas,std,four,sedan,fwd,front,98.3,171.7,64.4,55.7,2142,ohc,four,97,mpfi,3.43,2.59,9.0,68,5100,31,36,6850
+73,3,honda mirrek dl,gas,std,two,hatchback,fwd,front,93.1,157.3,63.8,50.8,1931,ohc,four,90,1bbl,3.01,3.17,9.4,70,5500,31,38,7150
+74,-1,honda mirrek dl,gas,std,four,sedan,fwd,front,103.8,176.2,65.4,55.5,2476,ohc,four,151,mpfi,3.73,3.5,8.6,112,5200,27,32,8200
+75,1,honda mirrek gl,gas,std,two,hatchback,fwd,front,94.5,166.3,65.2,52.0,2263,ohc,four,120,1bbl,3.2,3.65,8.7,88,5800,27,31,7400
+76,3,honda mirrek gt,gas,std,two,hatchback,fwd,front,94.5,168.7,66.5,52.5,2091,ohc,four,111,1bbl,3.14,3.63,9.0,92,5800,27,30,9000
+77,1,honda sulvane,gas,std,two,hatchback,fwd,front,99.1,171.7,65.6,56.1,2145,ohc,four,91,1bbl,3.06,3.06,9.5,62,5200,34,40,5500
+78,1,honda sulvane,gas,std,two,sedan,fwd,front,93.1,157.4,63.8,53.7,1913,ohc,four,92,2bbl,3.02,3.24,8.5,62,4800,36,40,6500
+79,0,honda sulvane,gas,std,four,sedan,fwd,front,95.9,159.1,63.8,54.1,1989,ohc,four,90,1bbl,2.91,3.32,9.0,70,5500,31,37,6650
+80,0,honda sulvane,gas,std,four,wagon,fwd,front,96.5,173.2,65.4,54.3,2096,ohc,four,110,1bbl,3.23,3.44,8.7,76,5500,30,35,6700
+81,-1,honda sulvane dl,gas,std,two,hatchback,fwd,front,96.9,158.7,64.4,53.0,1989,ohc,four,91,1bbl,2.94,3.27,9.4,68,5500,31,36,6650
+82,-1,honda sulvane dl,gas,std,four,sedan,fwd,front,94.5,167.3,63.8,55.4,2189,ohc,four,98,1bbl,3.06,3.25,9.0,70,4800,31,38,7000
+83,1,honda sulvane gl,gas,std,two,hatchback,fwd,front,102.6,177.0,65.4,54.5,2446,ohc,four,108,1bbl,3.18,3.42,9.4,76,5500,25,30,7300
+84,0,honda sulvane gl,gas,std,four,sedan,fwd,front,100.2,178.6,65.4,55.7,2535,ohc,four,141,1bbl,3.54,3.55,9.48,100,5000,24,30,8950
+85,1,honda sulvane gt,gas,std,two,hatchback,fwd,front,93.7,157.3,63.8,51.6,1982,ohc,four,92,1bbl,2.92,3.41,8.59,76,5650,28,34,7450
+86,3,honda sulvane sport,gas,std,two,hatchback,fwd,front,88.4,157.3,64.0,50.6,1921,ohc,four,92,1bbl,2.92,3.46,9.5,70,6000,30,37,9250
+87,0,isuzu jorvane,gas,std,two,hatchback,rwd,front,99.1,173.3,66.5,54.3,2371,ohc,four,109,spfi,3.32,3.15,8.3,90,5000,25,30,7800
+88,0,isuzu jorvane,gas,std,two,sedan,fwd,front,94.5,173.4,65.2,52.8,2301,ohc,four,108,2bbl,3.22,3.24,9.0,90,5350,24,30,8200
+89,1,isuzu jorvane,gas,std,four,sedan,rwd,front,96.6,165.3,64.8,54.5,2385,ohc,four,98,2bbl,3.49,2.57,8.4,84,4400,24,29,8500
+90,-1,isuzu jorvane dl,gas,std,four,sedan,fwd,front,97.3,175.6,63.8,56.7,2769,ohc,four,110,2bbl,3.24,3.34,7.7,69,5000,21,26,10600
+91,-1,isuzu vindra,gas,std,two,hatchback,rwd,front,95.3,159.1,63.8,55.7,2023,ohc,four,97,spfi,3.25,2.94,9.0,70,5500,31,36,6950
+92,3,isuzu vindra,gas,std,two,sedan,fwd,front,88.6,158.7,63.8,50.4,1970,ohc,four,92,2bbl,2.98,3.24,10.6,68,5250,31,38,7150
+93,1,isuzu vindra,gas,std,four,sedan,fwd,front,93.7,166.3,63.8,53.7,2290,ohc,four,134,2bbl,3.23,3.96,7.6,73,5200,28,34,7800
+94,0,isuzu vindra dl,gas,std,four,sedan,rwd,front,96.1,170.8,66.2,55.5,2385,ohc,four,121,2bbl,3.48,3.2,10.0,114,5500,27,32,9050
+95,0,jaguar ambrel,gas,std,two,sedan,rwd,front,104.3,192.7,67.4,55.7,3501,ohcv,twelve,326,mpfi,3.41,2.95,9.0,160,4200,16,20,22600
+96,0,jaguar ambrel,gas,std,four,sedan,rwd,front,109.1,197.3,70.3,55.7,3045,dohc,six,164,mpfi,3.45,2.91,8.7,121,4800,19,25,31250
+97,0,jaguar ambrel dl,gas,std,four,sedan,rwd,front,112.0,192.7,70.3,56.2,3760,dohc,six,258,mpfi,3.88,3.48,8.13,184,5100,16,21,37600
+98,-1,jaguar lutrin,gas,std,four,sedan,rwd,front,114.2,198.9,71.7,55.7,3748,dohc,six,181,mpfi,3.56,3.02,8.7,175,5000,14,19,35200
+99,0,jaguar lutrin,gas,std,two,sedan,rwd,front,108.5,199.6,71.7,54.7,3711,ohcv,twelve,326,mpfi,3.33,3.09,8.5,176,5000,16,19,35700
+100,0,jaguar lutrin dl,gas,std,four,sedan,rwd,front,108.0,194.3,70.3,53.7,3908,dohc,six,258,mpfi,3.93,3.53,9.0,182,4750,16,21,39300
+101,1,mazda cadro,gas,std,two,hatchback,fwd,front,93.5,156.8,63.8,51.9,1876,ohc,four,90,2bbl,2.91,3.39,9.4,62,5500,37,45,6250
+102,1,mazda cadro,gas,std,four,hatchback,fwd,front,94.5,159.2,63.8,56.1,2015,ohc,four,92,2bbl,3.07,3.19,9.5,69,5400,31,37,6750
+103,3,mazda cadro,gas,std,four,sedan,fwd,front,89.9,158.7,63.8,53.7,2023,ohc,four,109,2bbl,3.24,3.28,9.0,70,4800,30,36,6900
+104,2,mazda cadro dl,gas,std,two,hatchback,fwd,front,97.3,175.4,64.4,52.8,2380,ohc,four,110,2bbl,3.4,3.08,7.54,70,4800,30,38,7300
+105,2,mazda cadro dl,gas,std,four,sedan,fwd,front,93.1,167.3,64.4,52.8,2032,ohc,four,108,2bbl,3.31,3.07,9.0,70,4800,28,35,7950
+106,1,mazda cadro gl,gas,std,two,hatchback,fwd,front,102.9,171.8,64.4,54.6,2366,ohc,four,110,2bbl,3.19,3.49,8.69,84,5500,27,34,8400
+107,2,mazda cadro gl,diesel,std,four,sedan,fwd,front,96.5,170.0,65.5,56.5,2365,ohc,four,108,idi,2.88,3.99,22.64,63,5000,31,38,9250
+108,1,mazda cadro gt,gas,std,two,hatchback,rwd,front,93.7,167.4,64.0,49.6,2506,rotor,two,70,4bbl,3.46,3.5,9.0,116,5000,25,31,9550
+109,1,mazda cadro gt,gas,std,four,sedan,fwd,front,97.3,172.4,65.4,55.7,2446,ohc,four,120,2bbl,3.5,3.15,8.7,97,5000,24,30,10000
+110,0,mazda cadro sport,gas,std,two,hatchback,rwd,front,98.8,177.8,67.9,50.6,2509,rotor,two,80,mpfi,3.59,3.5,9.0,144,5000,24,29,15700
+111,0,mazda plimm,gas,std,two,hatchback,fwd,front,94.5,165.3,63.8,55.7,1990,ohc,four,110,2bbl,3.78,2.39,9.4,68,4350,33,39,6700
+112,2,mazda plimm,gas,std,four,sedan,fwd,front,97.3,171.7,65.5,54.5,2128,ohc,four,92,2bbl,3.08,3.06,8.6,68,4800,28,34,7150
+113,1,mazda plimm dl,gas,std,two,hatchback,fwd,front,93.7,164.5,64.1,50.8,1955,ohc,four,119,2bbl,3.46,3.14,9.0,82,5000,27,32,7800
+114,1,mazda plimm dl,gas,std,four,sedan,fwd,front,98.4,175.6,64.1,56.5,2326,ohc,four,98,2bbl,3.19,3.02,9.0,76,5200,23,29,8900
+115,0,mazda plimm gl,gas,std,four,sedan,fwd,front,98.4,168.8,63.8,57.5,2113,ohc,four,92,2bbl,3.26,2.84,9.31,76,5800,26,33,9300
+116,0,mazda plimm gl,gas,std,two,hatchback,rwd,front,97.0,166.6,66.5,53.2,2272,rotor,two,70,4bbl,3.27,3.07,9.4,95,4350,27,32,9550
+117,0,mazda plimm gt,gas,std,two,hatchback,rwd,front,96.9,176.8,66.9,50.2,2958,rotor,two,70,4bbl,3.5,3.51,8.0,110,4800,23,26,11100
+118,3,mazda soreth,gas,std,two,hatchback,fwd,front,96.2,168.8,64.8,54.1,2190,ohc,four,120,2bbl,3.39,3.4,7.6,69,4800,27,32,7050
+119,0,Mazda soreth,diesel,std,four,sedan,rwd,front,99.1,175.5,65.4,55.7,2349,ohc,four,92,idi,3.13,3.0,23.0,68,4200,36,41,7900
+120,2,mazda soreth dl,gas,std,two,hatchback,fwd,front,95.7,168.7,64.2,50.8,2275,ohc,four,110,2bbl,3.26,3.35,8.7,82,5000,27,33,8000
+121,-1,mazda soreth dl,gas,std,four,sedan,fwd,front,97.3,172.1,66.5,55.1,2273,ohc,four,109,2bbl,3.33,3.18,9.3,82,4800,25,30,8950
+122,2,mazda soreth gl,diesel,std,four,sedan,rwd,front,93.7,158.1,63.8,52.0,2023,ohc,four,90,idi,2.84,3.6,23.0,57,4800,42,48,9300
+123,2,mazda soreth gl,gas,std,two,hatchback,fwd,front,94.5,159.3,63.8,52.0,1969,ohc,four,91,2bbl,2.97,3.32,9.33,76,5500,31,40,9550
+124,1,mazda soreth gt,gas,std,two,hatchback,rwd,front,95.3,173.2,66.3,48.8,2676,rotor,two,70,4bbl,3.05,3.58,8.7,142,5200,19,25,15700
+125,3,mazda yevani,gas,std,two,hatchback,fwd,front,93.7,157.2,63.9,50.6,1986,ohc,four,97,2bbl,3.05,3.39,8.6,72,5200,27,35,6500
+126,0,mazda yevani,diesel,std,four,sedan,fwd,front,94.5,166.3,64.4,55.3,1943,ohc,four,90,idi,3.04,3.1,23.0,49,4150,48,53,6900
+127,0,mazda yevani,gas,std,four,hatchback,fwd,front,96.1,172.4,64.0,55.8,2572,ohc,four,122,2bbl,3.47,3.3,8.7,71,4800,26,32,7800
+128,2,mazda yevani dl,gas,std,two,hatchback,fwd,front,93.7,166.3,64.8,52.0,2010,ohc,four,119,2bbl,3.03,4.16,9.0,70,5000,30,36,7750
+129,0,mazda yevani dl,gas,std,four,sedan,rwd,front,96.1,166.3,63.8,54.5,2380,ohc,four,97,mpfi,3.23,2.96,9.4,86,4800,27,32,8350
+130,1,mazda yevani gl,gas,std,two,hatchback,rwd,front,93.7,164.2,64.4,50.8,2258,rotor,two,70,mpfi,3.35,2.64,8.8,86,5000,27,32,8850
+131,0,Mazda yevani gl,gas,std,four,sedan,fwd,front,96.5,169.0,65.4,51.5,2140,ohc,four,92,2bbl,3.06,3.19,9.6,84,5750,26,31,9300
+132,-1,mazda yevani gt,gas,std,two,hatchback,rwd,front,97.0,172.4,65.9,54.1,2658,rotor,two,70,4bbl,3.39,3.23,9.2,88,5500,24,28,9950
+133,1,mazda yevani gt,gas,std,four,sedan,rwd,front,108.2,188.8,68.9,56.1,3239,ohc,four,146,mpfi,3.79,3.21,9.14,114,5000,19,25,17600
+134,1,mazda yevani sport,gas,std,two,hatchback,rwd,front,109.1,186.7,68.0,54.4,3364,rotor,two,80,4bbl,3.78,3.1,8.69,176,4400,17,22,17700
+135,1,mercedes-benz halvex,diesel,turbo,two,hardtop,rwd,front,103.3,186.6,66.5,56.3,3702,ohc,five,183,idi,3.62,3.62,21.0,116,4250,23,26,17500
+136,-1,mercedes-benz halvex,diesel,turbo,four,sedan,rwd,front,117.0,202.6,71.7,59.8,3739,ohc,five,183,idi,3.69,3.41,21.5,114,4150,21,25,33600
+137,0,mercedes-benz halvex,gas,std,two,convertible,rwd,front,107.9,198.9,67.9,55.4,3644,ohcv,eight,304,mpfi,3.75,3.44,8.78,182,5200,15,20,36450
+138,0,mercedes-benz halvex,diesel,turbo,four,wagon,rwd,front,120.2,205.1,71.8,58.7,4066,ohc,five,183,idi,3.56,3.72,21.0,151,4150,19,24,41100
+139,1,mercedes-benz halvex dl,gas,std,four,sedan,rwd,front,109.1,199.6,71.5,55.6,3746,ohcv,eight,234,mpfi,3.58,2.89,8.0,168,4800,15,21,36950
+140,2,mercedes-benz halvex dl,gas,std,two,hardtop,rwd,front,113.1,205.2,71.7,53.7,3966,ohcv,eight,308,mpfi,3.73,3.5,9.0,233,4800,14,20,44300
+141,1,mercedes-benz halvex gl,gas,std,four,sedan,rwd,front,107.9,199.0,71.7,55.1,3780,ohcv,eight,234,mpfi,3.42,3.21,8.6,203,4800,16,20,38450
+142,0,mercedes-benz torrun,diesel,turbo,four,sedan,rwd,front,114.3,198.9,71.7,55.7,3743,ohc,five,183,idi,3.54,3.71,21.6,142,4350,19,22,33700
+143,0,mercedes-benz torrun,gas,std,two,convertible,rwd,front,112.9,199.6,68.8,56.7,4022,ohcv,eight,234,mpfi,3.47,3.11,8.4,184,4750,13,18,40550
+144,-1,mercedes-benz torrun,diesel,turbo,four,wagon,rwd,front,114.8,203.0,71.7,56.4,4060,ohc,five,183,idi,3.63,3.65,21.0,138,4350,19,26,41200
+145,0,mercedes-benz torrun,gas,std,two,hardtop,rwd,front,109.1,192.7,71.7,50.8,3819,ohcv,eight,234,mpfi,3.18,3.74,9.0,211,6050,13,17,41600
+146,0,mercedes-benz torrun dl,gas,std,four,sedan,rwd,front,104.3,199.6,68.9,52.6,3926,ohcv,eight,234,mpfi,3.37,3.22,8.0,207,5400,14,19,37000
+147,-2,mercedes-benz torrun gl,diesel,turbo,four,sedan,rwd,front,116.8,205.7,71.7,58.7,4066,ohc,five,183,idi,3.62,3.46,21.0,110,4200,19,23,39600
+148,0,mercedes-benz wexil,diesel,turbo,four,sedan,rwd,front,113.5,202.9,71.9,55.7,4066,ohc,five,183,idi,3.61,3.57,21.0,154,4150,19,24,36000
+149,0,mercedes-benz wexil,diesel,turbo,two,hardtop,rwd,front,115.6,202.8,71.4,56.7,4054,ohc,five,183,idi,3.43,3.93,21.0,160,4400,19,25,41950
+150,1,mercedes-benz wexil dl,gas,std,four,sedan,rwd,front,114.2,202.6,71.7,58.7,4066,ohcv,eight,304,mpfi,3.72,3.48,7.5,182,4800,13,16,37000
+151,0,mercury gellan,gas,turbo,two,hatchback,rwd,front,103.3,188.8,68.0,52.7,3252,ohc,four,152,mpfi,3.75,3.36,7.6,162,4800,19,21,13850
+152,3,mercury gellan dl,gas,turbo,two,hatchback,rwd,front,109.6,199.2,71.4,52.6,3746,ohc,four,156,mpfi,3.77,3.4,8.46,184,4800,15,20,34100
+153,0,mitsubishi daruk,gas,std,four,sedan,fwd,front,94.5,167.3,63.7,53.8,2275,ohc,four,141,2bbl,3.57,3.45,8.5,76,4500,31,36,6800
+154,0,mitsubishi daruk,gas,std,two,hatchback,fwd,front,93.7,157.3,64.2,55.7,1948,ohc,four,97,2bbl,2.98,3.48,9.4,70,5250,31,36,6850
+155,1,mitsubishi daruk dl,gas,std,two,hatchback,fwd,front,96.5,173.2,64.8,54.1,2410,ohc,four,97,2bbl,3.11,3.2,9.0,69,5200,25,30,7450
+156,1,mitsubshi daruk dl,gas,std,four,sedan,fwd,front,95.9,172.0,63.9,53.1,2414,ohc,four,122,2bbl,3.5,3.22,9.03,86,4800,25,30,8000
+157,3,mitsubishi daruk gl,gas,turbo,two,hatchback,fwd,front,94.5,165.3,65.0,53.3,2134,ohc,four,109,spdi,3.21,3.3,7.5,114,5200,22,27,8200
+158,2,mitsubishi daruk gl,gas,turbo,four,sedan,fwd,front,102.4,178.2,67.9,52.8,2569,ohc,four,122,spdi,3.19,3.8,9.4,152,5500,23,29,15550
+159,3,mitsubishi daruk gt,gas,turbo,two,hatchback,fwd,front,93.7,157.3,63.8,53.0,2026,ohc,four,92,spdi,2.98,3.22,8.0,97,5200,29,34,8500
+160,0,mitsubishi daruk sport,gas,turbo,two,hatchback,fwd,front,99.3,173.6,66.5,53.0,2385,ohc,four,141,spdi,3.56,3.48,8.76,123,5000,27,34,9950
+161,0,mitsubishi daruk touring,gas,turbo,two,hatchback,fwd,front,102.5,176.2,66.9,54.4,2687,ohc,four,122,spdi,3.49,3.18,7.0,121,4800,20,23,11850
+162,-1,mitsubishi fovik,gas,std,two,hatchback,fwd,front,96.2,165.3,63.8,54.9,2004,ohc,four,92,2bbl,3.05,3.21,9.0,57,5000,31,35,6500
+163,0,mitsubishi fovik,gas,std,four,sedan,fwd,front,95.3,165.6,63.8,56.3,1968,ohc,four,92,spdi,3.25,2.72,9.5,68,5400,31,36,6650
+164,1,mitsubishi fovik dl,gas,turbo,two,hatchback,fwd,front,94.4,158.9,65.4,52.0,2279,ohc,four,108,spdi,3.1,3.54,8.1,116,5800,19,24,7100
+165,3,mitsubishi fovik dl,gas,std,four,sedan,fwd,front,89.1,150.0,63.6,50.8,1967,ohc,four,98,spdi,2.96,3.55,8.4,69,5000,27,33,8000
+166,3,mitsubshi fovik gl,gas,std,two,hatchback,fwd,front,99.1,173.2,66.1,56.4,2328,ohc,four,121,2bbl,3.28,3.5,8.5,70,5000,27,33,8100
+167,0,mitsubishi fovik gl,gas,turbo,four,sedan,fwd,front,95.9,173.0,65.0,54.5,2507,ohc,four,130,spdi,3.41,3.5,7.6,116,4800,23,30,12250
+168,1,mitsubishi fovik gt,gas,turbo,two,hatchback,fwd,front,96.1,167.3,66.3,50.2,2223,ohc,four,109,spdi,3.4,3.03,9.41,116,5250,24,31,8500
+169,0,mitsubishi fovik sport,gas,turbo,two,hatchback,fwd,front,95.7,169.1,66.5,52.6,2367,ohc,four,98,spdi,2.94,3.61,7.5,100,5500,23,29,8950
+170,2,mitsubishi fovik touring,gas,std,two,hatchback,fwd,front,95.3,169.7,65.4,54.4,2338,ohc,four,108,2bbl,3.3,3.09,8.5,68,4800,26,33,11250
+171,0,mitsubishi isket,gas,std,two,hatchback,fwd,front,94.5,157.3,63.8,52.8,1950,ohc,four,92,2bbl,2.99,3.32,9.48,68,5200,31,37,6950
+172,3,mitsubishi isket,gas,std,four,sedan,fwd,front,93.7,158.8,63.8,51.6,2024,ohc,four,90,2bbl,2.97,3.29,9.4,70,5800,25,31,7800
+173,0,mitsubishi isket dl,gas,std,two,hatchback,fwd,front,89.4,151.2,64.0,49.6,1950,ohc,four,98,2bbl,3.16,3.2,8.5,68,5200,31,36,7950
+174,2,mitsubishi isket dl,gas,std,four,sedan,fwd,front,95.7,176.2,66.5,53.7,2264,ohc,four,98,2bbl,2.96,3.46,9.4,85,6000,24,29,10000
+175,1,mitsubishi isket gl,gas,std,two,hatchback,fwd,front,93.1,157.3,64.4,50.6,2014,ohc,four,92,2bbl,2.9,3.39,9.0,87,5900,27,34,8500
+176,3,mitsubishi isket gt,gas,turbo,two,hatchback,fwd,front,93.7,157.3,64.2,50.6,1967,ohc,four,92,spdi,3.22,2.7,8.5,121,5800,22,28,8900
+177,1,mitsubishi isket sport,gas,turbo,two,hatchback,fwd,front,94.5,158.7,65.7,53.0,2252,ohc,four,134,spdi,3.43,3.63,7.6,101,5250,27,33,10900
+178,0,mitsubishi isket touring,gas,turbo,two,hatchback,fwd,front,101.3,177.4,65.7,54.5,2923,ohc,four,97,spdi,3.21,2.99,8.0,112,5400,19,24,13200
+179,0,nissan kessa,gas,std,four,sedan,fwd,front,99.1,173.2,64.0,53.6,2385,ohc,four,141,2bbl,3.62,3.38,9.0,85,4500,31,37,7000
+180,0,nissan kessa,gas,std,four,hatchback,fwd,front,102.8,176.2,64.6,55.7,2370,ohc,four,120,2bbl,3.28,3.5,8.7,90,5000,24,30,7050
+181,0,nissan kessa,gas,std,two,sedan,fwd,front,99.3,171.2,63.9,54.5,2262,ohc,four,108,2bbl,3.34,3.05,8.5,69,4650,31,37,7150
+182,1,nissan kessa,gas,std,four,wagon,fwd,front,93.7,158.8,63.8,52.8,1989,ohc,four,90,2bbl,3.03,3.11,9.3,68,5500,26,32,7450
+183,-1,nissan kessa,gas,std,two,hatchback,fwd,front,103.7,173.2,64.2,58.7,2404,ohc,four,122,2bbl,3.35,3.44,9.0,76,4400,28,33,7600
+184,1,nisan kessa,gas,std,two,hardtop,fwd,front,96.5,172.9,64.8,53.7,2266,ohc,four,97,2bbl,3.21,2.96,9.0,76,5200,26,32,11400
+185,0,nissan kessa dl,gas,std,two,sedan,fwd,front,95.2,166.3,64.4,50.2,2195,ohc,four,98,2bbl,3.33,2.76,9.0,68,4800,30,36,8250
+186,1,nissan kessa dl,gas,std,four,sedan,fwd,front,94.5,168.9,65.4,50.8,2381,ohcv,six,145,mpfi,3.04,3.31,9.6,111,5800,25,30,9400
+187,1,nissan kessa dl,gas,std,four,wagon,fwd,front,105.8,191.6,68.4,52.8,3075,ohcv,six,194,mpfi,3.52,3.33,8.3,121,4150,19,23,10250
+188,2,nissan kessa dl,gas,std,two,hatchback,rwd,front,93.7,171.7,65.4,49.6,2548,ohcv,six,171,mpfi,3.31,3.33,9.5,154,5500,24,27,12500
+189,0,nissan kessa gl,gas,std,four,sedan,fwd,front,98.8,176.2,66.9,52.4,2845,ohcv,six,181,mpfi,3.55,3.01,9.3,110,5000,19,24,12300
+190,1,nissan nolvi,gas,std,four,sedan,fwd,front,94.5,167.2,63.8,52.0,2028,ohc,four,97,2bbl,3.04,3.36,9.0,82,6350,24,30,7300
+191,0,nissan nolvi,gas,std,two,sedan,fwd,front,96.5,172.6,64.1,55.1,2278,ohc,four,120,2bbl,3.5,3.19,9.2,76,4850,29,30,7450
+192,1,nissan nolvi,gas,std,two,hatchback,rwd,front,94.2,165.3,63.8,49.6,2134,ohcv,six,161,mpfi,3.27,3.24,9.5,123,5300,26,28,7800
+193,-1,nissan nolvi,gas,std,four,wagon,fwd,front,104.3,177.0,65.6,56.2,2456,ohc,four,92,2bbl,3.06,3.06,9.0,84,5000,24,30,7950
+194,2,nissan nolvi,gas,std,four,hatchback,fwd,front,94.5,169.7,64.1,49.6,2337,ohc,four,91,2bbl,2.93,3.34,9.5,95,6000,24,30,11600
+195,1,nisan nolvi,gas,std,two,hardtop,fwd,front,94.5,171.7,66.5,50.7,2326,ohc,four,108,2bbl,3.1,3.54,8.0,88,5500,24,29,15000
+196,2,nissan nolvi dl,gas,std,two,sedan,fwd,front,94.5,169.7,65.6,53.1,2111,ohc,four,98,2bbl,3.29,2.96,9.89,76,5200,31,37,8500
+197,2,nissan nolvi dl,gas,std,four,sedan,fwd,front,97.0,176.2,66.5,55.7,2414,ohc,four,108,2bbl,3.35,3.04,7.63,69,4550,26,31,10000
+198,2,nissan nolvi dl,gas,std,four,wagon,fwd,front,96.5,183.2,66.1,56.5,2833,ohcv,six,171,mpfi,3.22,3.5,8.7,111,4800,21,25,13300
+199,3,nissan nolvi dl,gas,std,two,hatchback,rwd,front,95.3,166.3,64.4,49.4,2385,ohcv,six,152,mpfi,3.08,3.55,9.0,111,5200,19,23,14450
+200,1,nissan nolvi gl,gas,std,four,sedan,fwd,front,107.9,194.7,70.6,54.1,2823,ohc,four,146,2bbl,3.7,3.36,9.0,111,4500,23,28,16650
+201,1,nissan praxo,gas,std,four,sedan,fwd,front,93.7,161.2,63.8,49.5,2011,ohc,four,120,2bbl,3.34,3.38,9.3,75,4250,31,38,7550
+202,2,nissan praxo,diesel,std,two,sedan,fwd,front,97.3,166.3,65.5,54.3,2275,ohc,four,122,idi,3.17,3.87,22.5,59,4200,46,51,7900
+203,-1,nissan praxo,gas,std,four,wagon,fwd,front,94.5,165.7,65.6,50.2,1955,ohc,four,98,2bbl,3.17,3.12,9.4,86,4800,31,38,7950
+204,0,nissan praxo,gas,std,two,hatchback,rwd,front,93.7,166.3,65.4,49.6,2732,ohcv,six,181,mpfi,3.32,3.4,9.04,145,5400,21,27,8500
+205,1,nissan praxo dl,gas,std,two,sedan,fwd,front,94.5,172.4,65.4,55.5,2283,ohc,four,122,2bbl,3.44,3.17,9.0,86,5000,28,35,9250
+206,1,nissan praxo dl,gas,std,four,sedan,fwd,front,98.8,175.5,65.6,54.8,2535,ohcv,six,181,mpfi,3.28,3.64,7.83,101,4250,24,29,11850
+207,2,nissan praxo dl,gas,turbo,two,hatchback,rwd,front,96.5,171.1,66.5,50.8,3252,ohcv,six,164,mpfi,3.31,3.16,7.5,161,5500,17,21,15400
+208,0,nissan ulden,diesel,std,two,sedan,fwd,front,98.4,173.2,65.0,55.7,2337,ohc,four,146,idi,3.37,4.09,21.97,59,4150,37,43,8050
+209,3,nissan ulden,gas,std,four,wagon,fwd,front,97.0,172.0,64.8,53.0,2379,ohc,four,108,2bbl,3.07,3.54,9.0,88,5500,22,29,9300
+210,0,nissan ulden,gas,std,four,sedan,fwd,front,104.5,177.5,65.7,55.5,2695,ohc,four,110,2bbl,3.09,3.75,7.22,73,5500,24,30,9300
+211,1,nissan ulden,gas,std,two,hatchback,fwd,front,97.3,173.2,66.5,53.0,2182,ohc,four,141,2bbl,3.35,3.91,8.5,92,5000,27,33,10000
+212,1,nissan ulden dl,gas,std,two,sedan,fwd,front,99.1,175.6,66.3,55.7,2414,ohc,four,132,2bbl,3.53,3.43,8.37,110,5500,23,28,10150
+213,0,nissan ulden dl,gas,std,four,sedan,fwd,front,95.7,173.5,65.5,50.2,2370,ohcv,six,161,mpfi,3.28,3.24,7.5,95,4500,23,29,11900
+214,1,nissan ulden dl,gas,turbo,two,hatchback,rwd,front,102.4,176.8,66.9,51.2,3222,ohcv,six,209,mpfi,3.61,3.54,7.5,208,5500,16,21,21300
+215,1,peugeot correl,gas,std,four,sedan,rwd,front,95.8,181.6,63.8,54.3,2874,l,four,141,mpfi,3.77,3.29,9.0,99,4800,24,30,12450
+216,-1,peugeot correl,gas,std,four,wagon,rwd,front,104.3,184.0,66.9,55.7,2911,l,four,140,mpfi,3.66,3.36,8.4,121,5100,22,25,15300
+217,0,peugeot correl dl,gas,std,four,sedan,rwd,front,107.9,188.8,66.5,58.7,3017,l,four,141,mpfi,3.72,3.18,8.5,136,5200,19,24,13800
+218,0,peugeot correl dl,diesel,turbo,four,wagon,rwd,front,106.9,188.8,67.2,55.7,3286,l,four,152,idi,3.52,3.87,21.95,94,4800,28,32,18150
+219,-1,peugeot correl gl,diesel,turbo,four,sedan,rwd,front,109.1,180.2,67.7,57.5,2731,l,four,120,idi,3.49,3.04,23.0,86,4200,31,33,15650
+220,2,peugeot correl gt,gas,std,four,sedan,rwd,front,97.3,181.7,66.5,52.8,2911,l,four,110,mpfi,3.48,2.82,9.0,111,5200,23,29,16900
+221,1,peugeot lirette,diesel,turbo,four,sedan,rwd,front,95.7,172.0,64.8,53.0,2451,l,four,109,idi,3.11,3.59,21.69,69,4200,31,37,10700
+222,0,peugeot lirette,gas,std,four,wagon,rwd,front,97.0,176.2,65.1,54.4,2772,l,four,122,mpfi,3.46,3.07,8.6,102,5000,19,23,12700
+223,-1,peugeot lirette dl,gas,std,four,sedan,rwd,front,107.9,188.8,65.4,59.1,3048,l,four,122,mpfi,3.52,3.2,8.4,84,4200,21,24,12600
+224,1,peugeot lirette dl,gas,std,four,wagon,rwd,front,96.5,172.0,64.6,55.7,2676,l,four,140,mpfi,3.8,3.05,9.4,114,4800,24,29,16500
+225,-1,peugeot lirette gl,gas,std,four,sedan,rwd,front,107.9,180.2,66.5,55.5,2758,l,four,134,mpfi,3.51,3.35,9.0,155,5000,19,23,14400
+226,1,peugeot lirette gl,diesel,turbo,four,wagon,rwd,front,104.8,189.5,67.9,55.7,3508,l,four,132,idi,3.43,3.5,21.98,111,5200,21,25,19600
+227,3,peugeot lirette gt,diesel,turbo,four,sedan,rwd,front,96.4,172.8,68.4,52.0,2939,l,four,122,idi,3.61,3.09,23.0,102,4500,31,36,16400
+228,0,peugeot lirette sport,gas,turbo,four,sedan,rwd,front,109.1,197.1,70.3,52.6,3499,l,four,156,mpfi,3.82,3.48,7.5,202,5500,16,20,18950
+229,0,peugeot vauden,diesel,turbo,four,sedan,rwd,front,107.9,186.7,67.7,59.1,2844,l,four,120,idi,3.41,3.29,22.5,69,4200,31,36,11450
+230,3,peugeot vauden,gas,std,four,wagon,rwd,front,97.3,175.6,65.7,54.5,2651,l,four,122,mpfi,3.75,2.73,9.0,101,5200,24,31,12900
+231,-1,peugeot vauden dl,diesel,turbo,four,sedan,rwd,front,104.3,177.7,67.2,56.7,2809,l,four,121,idi,3.33,3.55,23.0,85,4800,29,34,13450
+232,-1,peugeot vauden dl,diesel,turbo,four,wagon,rwd,front,114.2,198.9,69.5,56.7,3073,l,four,122,idi,3.39,3.29,21.5,82,4200,28,30,16550
+233,0,peugeot vauden gl,gas,std,four,sedan,rwd,front,107.9,186.7,66.9,54.9,2420,l,four,110,mpfi,3.32,3.1,9.5,116,5500,23,31,14950
+234,0,peugeot vauden gl,diesel,turbo,four,wagon,rwd,front,107.9,180.5,68.4,53.6,3059,l,four,108,idi,3.34,3.03,21.93,90,4800,24,30,22550
+235,0,peugeot vauden gt,diesel,turbo,four,sedan,rwd,front,106.9,176.2,66.5,56.7,3101,l,four,121,idi,3.42,3.33,23.0,85,4250,28,32,16600
+236,-1,peugeot vauden sport,gas,turbo,four,sedan,rwd,front,114.2,189.6,68.9,59.1,3748,l,four,156,mpfi,3.85,3.39,7.6,203,5500,16,21,32300
+237,1,plymouth hobrin,gas,std,two,hatchback,fwd,front,94.5,170.2,65.2,53.3,2190,ohc,four,97,2bbl,3.13,3.18,9.55,69,5200,30,36,6250
+238,3,plymouth hobrin,gas,std,four,sedan,fwd,front,93.7,157.3,63.8,51.6,1967,ohc,four,92,2bbl,3.08,3.08,9.0,69,5000,31,38,6500
+239,3,plymouth hobrin,gas,std,four,hatchback,fwd,front,93.7,158.7,64.4,50.8,1939,ohc,four,92,2bbl,3.02,3.23,9.3,69,5400,28,33,6650
+240,3,plymouth hobrin,gas,std,four,wagon,fwd,front,95.7,159.1,63.8,51.6,2039,ohc,four,92,2bbl,2.91,3.43,8.8,70,4800,23,31,8000
+241,1,plymouth hobrin dl,gas,turbo,two,hatchback,fwd,front,97.3,171.0,63.8,55.5,2405,ohc,four,108,spdi,3.23,3.42,7.0,115,5500,21,28,8800
+242,0,plymouth hobrin dl,gas,std,four,sedan,fwd,front,97.0,174.6,66.5,55.1,2338,ohc,four,141,2bbl,3.54,3.5,9.0,111,5000,28,35,13500
+243,0,plymouth jaxel,gas,std,two,hatchback,fwd,front,94.3,157.3,63.8,52.8,1907,ohc,four,90,2bbl,2.95,3.27,9.5,68,5500,36,42,6350
+244,0,plymouth jaxel,gas,std,four,hatchback,fwd,front,98.5,167.3,63.9,57.5,2128,ohc,four,90,2bbl,3.05,3.19,9.4,69,6000,30,36,7300
+245,0,plymouth jaxel,gas,std,four,sedan,fwd,front,96.1,169.7,64.3,54.9,2432,ohc,four,110,2bbl,3.27,3.28,8.5,84,5000,27,33,7900
+246,3,plymouth jaxel,gas,std,four,wagon,fwd,front,102.4,174.8,66.5,52.6,2640,ohc,four,141,2bbl,3.51,3.64,8.5,97,5500,23,30,8800
+247,0,plymouth jaxel dl,gas,turbo,two,hatchback,rwd,front,94.5,166.1,65.0,49.6,2191,ohc,four,110,spdi,3.27,3.23,8.6,125,5450,24,30,8950
+248,1,plymouth mendo,gas,turbo,two,hatchback,fwd,front,93.1,157.3,64.1,52.0,2031,ohc,four,92,spdi,3.03,3.21,9.4,101,6000,30,35,7500
+249,2,plymouth mendo,gas,std,four,sedan,fwd,front,93.1,167.5,63.9,54.3,2164,ohc,four,98,2bbl,3.17,3.02,9.0,69,5200,24,29,12950
+250,1,plymouth mendo dl,gas,turbo,two,hatchback,rwd,front,97.2,177.8,66.5,52.0,3075,ohc,four,152,spdi,3.68,3.5,7.0,176,5000,17,24,16850
+251,0,porsche strale,gas,std,two,hatchback,rwd,front,109.1,198.9,68.4,55.7,3378,ohc,four,152,mpfi,3.82,3.25,9.3,95,4500,19,25,13650
+252,3,porsche strale,gas,std,two,hardtop,rwd,rear,93.7,168.8,65.2,52.0,2385,ohcf,six,194,mpfi,3.64,3.1,9.4,191,6000,17,24,21050
+253,1,porsche strale,gas,std,two,convertible,rwd,rear,93.7,171.9,65.2,50.8,2846,ohcf,six,181,mpfi,3.74,2.73,9.5,182,5800,19,24,28250
+254,0,porsche strale dl,gas,std,two,hatchback,rwd,front,112.3,202.6,71.5,55.7,3749,dohcv,eight,308,mpfi,3.76,3.48,9.0,176,4200,16,21,34600
+255,0,porsche strale dl,gas,std,two,hardtop,rwd,rear,95.3,180.2,68.4,54.1,3131,ohcf,six,209,mpfi,3.82,3.06,9.0,182,4800,17,24,36950
+256,-1,porsche veyl,gas,std,two,hatchback,rwd,front,113.0,199.6,71.7,56.2,3731,ohc,four,141,mpfi,3.68,3.26,9.2,95,5200,19,25,26600
+257,3,porsche veyl,gas,std,two,hardtop,rwd,rear,88.8,175.6,65.5,48.8,3149,ohcf,six,181,mpfi,3.57,3.02,9.41,207,6300,15,21,36300
+258,0,porsche veyl,gas,std,two,convertible,rwd,rear,95.7,188.8,66.5,53.3,3788,ohcf,six,209,mpfi,3.64,3.3,9.4,229,5650,16,23,36950
+259,1,porshe veyl dl,gas,std,two,hatchback,rwd,front,104.4,193.0,70.1,54.1,3943,dohcv,eight,304,mpfi,3.61,3.78,7.55,175,5200,14,20,36900
+260,2,porsche veyl dl,gas,std,two,hardtop,rwd,rear,95.7,186.6,66.3,53.0,3360,ohcf,six,209,mpfi,3.54,3.5,9.2,203,5400,15,22,37000
+261,0,renault fabrel,gas,std,two,hatchback,fwd,front,93.1,158.7,63.9,51.6,1987,ohc,four,92,mpfi,3.2,2.85,9.4,68,4800,31,38,7600
+262,3,renault fabrel,gas,std,four,wagon,fwd,front,93.7,157.3,63.8,53.0,2119,ohc,four,108,mpfi,2.99,3.9,8.5,70,5200,30,35,8250
+263,0,renault purvel,gas,std,two,hatchback,fwd,front,93.7,166.3,63.8,51.6,1969,ohc,four,79,mpfi,2.94,2.94,9.4,62,5800,31,37,6450
+264,2,renault purvel,gas,std,four,wagon,fwd,front,95.3,168.7,64.0,52.0,2205,ohc,four,97,mpfi,2.99,3.37,9.3,78,5500,30,36,6850
+265,1,saab halse,gas,std,two,hatchback,fwd,front,96.9,171.7,66.3,56.1,2202,ohc,four,98,mpfi,3.13,3.25,9.0,84,5200,26,33,7800
+266,0,saab halse,gas,std,four,sedan,fwd,front,96.7,171.7,65.4,55.7,2159,ohc,four,108,mpfi,3.32,3.23,10.0,84,5200,31,36,11600
+267,1,saab halse dl,gas,turbo,two,hatchback,fwd,front,97.3,171.7,65.4,55.7,2300,dohc,four,120,mpfi,3.33,3.54,7.5,116,5500,24,31,9950
+268,1,saab halse dl,gas,std,four,sedan,fwd,front,98.4,186.4,66.6,52.6,2841,ohc,four,146,mpfi,3.6,3.67,9.0,112,5500,19,26,18400
+269,3,saab halse gl,gas,turbo,two,hatchback,fwd,front,102.8,186.6,68.0,54.3,3104,dohc,four,140,mpfi,3.53,3.62,7.5,160,5500,16,23,16800
+270,-1,saab halse gl,gas,turbo,four,sedan,fwd,front,107.9,198.9,68.4,56.7,3013,dohc,four,156,mpfi,3.87,3.33,7.0,155,4550,21,28,21650
+271,0,saab nordvik,gas,std,two,hatchback,fwd,front,97.3,168.8,65.6,52.6,2024,ohc,four,97,mpfi,3.15,3.15,9.2,69,5500,31,39,7100
+272,0,saab nordvik,gas,std,four,sedan,fwd,front,98.8,177.8,65.7,54.5,2413,ohc,four,141,mpfi,3.65,3.4,8.5,95,4800,23,29,10400
+273,0,saab nordvik dl,gas,std,two,hatchback,fwd,front,98.7,173.5,66.5,58.7,2339,ohc,four,122,mpfi,3.47,3.35,9.0,69,4800,29,35,8950
+274,0,saab nordvik dl,gas,std,four,sedan,fwd,front,105.8,192.2,65.4,55.9,3045,ohc,four,152,mpfi,3.7,3.54,9.0,112,4400,23,30,11900
+275,-1,saab nordvik gl,gas,std,two,hatchback,fwd,front,104.4,183.5,68.4,56.3,2335,ohc,four,98,mpfi,3.24,3.01,9.0,88,5500,24,30,12750
+276,0,saab nordvik gl,gas,turbo,four,sedan,fwd,front,107.9,198.9,68.9,56.3,3228,dohc,four,156,mpfi,3.77,3.54,8.3,201,5400,18,24,21000
+277,0,subaru akemo,gas,std,four,wagon,4wd,front,94.5,158.7,63.8,53.7,2024,ohcf,four,92,2bbl,3.25,2.72,9.6,69,5250,31,38,6800
+278,1,subaru akemo,gas,std,two,hatchback,4wd,front,96.1,167.3,64.0,53.5,2189,ohcf,four,122,2bbl,3.42,3.29,9.4,87,5250,31,37,7150
+279,0,subaru akemo,gas,std,four,sedan,4wd,front,96.3,157.3,63.8,52.6,1945,ohcf,four,90,2bbl,3.21,2.79,9.73,74,5500,31,37,7300
+280,1,subaru akemo dl,gas,std,four,wagon,fwd,front,97.1,176.8,64.7,56.3,2299,ohcf,four,98,mpfi,3.1,3.32,8.7,69,4800,30,36,8500
+281,-1,subaru akemo dl,gas,std,four,sedan,fwd,front,105.6,182.4,66.5,56.2,2337,ohcf,four,98,2bbl,3.3,2.9,7.5,82,5000,26,32,8850
+282,-1,subaru akemo dl,gas,std,two,hatchback,4wd,front,97.1,175.2,66.5,52.0,2410,ohcf,four,109,2bbl,3.3,3.16,9.0,95,5200,25,31,8900
+283,0,subaru akemo gl,gas,turbo,four,sedan,4wd,front,101.9,176.2,66.1,54.9,2929,ohcf,four,122,mpfi,3.34,3.39,7.0,114,4800,22,28,11250
+284,1,subaru akemo gl,gas,std,four,wagon,fwd,front,95.3,174.6,65.4,52.6,2579,ohcf,four,109,2bbl,3.22,3.34,8.8,99,5000,21,28,16600
+285,3,Subaru orvally,gas,std,four,wagon,fwd,front,93.7,157.3,64.4,50.6,1938,ohcf,four,97,2bbl,3.12,3.29,9.5,85,6000,30,38,6300
+286,0,subaru orvally,gas,std,two,hatchback,fwd,front,95.7,165.3,64.2,54.7,2024,ohcf,four,90,2bbl,3.1,3.02,9.0,68,4800,31,36,6600
+287,2,subaru orvally,gas,std,four,sedan,fwd,front,95.3,169.0,63.8,55.4,2144,ohcf,four,122,2bbl,3.42,3.23,9.31,69,4500,31,37,6650
+288,0,subaru orvally dl,gas,std,two,hatchback,fwd,front,97.3,171.8,64.6,55.5,1984,ohcf,four,92,2bbl,3.08,3.08,9.5,69,4800,31,38,7950
+289,3,subaru orvally dl,gas,std,four,wagon,4wd,front,93.1,157.3,63.8,52.6,2044,ohcf,four,91,2bbl,3.24,2.7,9.0,69,5200,25,33,8000
+290,1,subaru orvally dl,gas,std,four,sedan,fwd,front,94.5,166.3,64.6,52.8,2089,ohcf,four,97,2bbl,3.12,3.23,8.3,69,5200,27,34,8500
+291,0,subaru orvally gl,gas,std,four,sedan,4wd,front,103.5,186.7,67.9,54.9,2757,ohcf,four,122,2bbl,3.56,2.96,8.42,95,4250,24,31,10800
+292,0,subaru orvally gl,gas,turbo,four,wagon,4wd,front,96.5,173.5,65.6,51.6,3017,ohcf,four,122,mpfi,3.36,3.54,7.7,121,5500,20,26,16000
+293,0,subaru orvally gt,gas,turbo,four,sedan,4wd,front,99.2,176.2,66.5,54.4,2756,ohcf,four,141,mpfi,3.57,3.53,7.6,116,4800,19,24,13150
+294,1,subaru rovik,gas,std,four,wagon,fwd,front,93.7,157.2,63.8,56.1,1965,ohcf,four,90,mpfi,3.24,2.68,9.4,68,5800,30,35,7150
+295,-1,subaru rovik,gas,std,four,sedan,fwd,front,95.9,166.3,64.4,52.8,2016,ohcf,four,110,mpfi,3.1,3.54,7.6,72,4750,31,36,7900
+296,1,subaru rovik,gas,std,two,hatchback,fwd,front,94.5,166.8,64.0,52.6,2256,ohcf,four,98,2bbl,3.03,3.31,9.16,73,5000,28,33,7950
+297,0,subaru rovik dl,gas,std,four,sedan,fwd,front,96.3,171.7,65.5,53.7,2464,ohcf,four,108,mpfi,3.29,3.27,9.0,87,5000,25,30,8900
+298,0,subaru rovik dl,gas,std,two,hatchback,fwd,front,96.5,171.7,65.2,54.9,2325,ohcf,four,97,2bbl,3.16,3.04,8.43,70,5250,25,34,9300
+299,2,subaru rovik dl,gas,turbo,four,wagon,4wd,front,97.0,171.7,64.0,55.5,2456,ohcf,four,108,mpfi,3.32,3.08,8.3,110,4800,24,30,10550
+300,1,subaru rovik gl,gas,std,four,sedan,fwd,front,94.5,169.0,65.4,54.3,2385,ohcf,four,110,2bbl,3.24,3.31,9.5,84,5400,27,34,12850
+301,1,toyota bralto,gas,std,two,hatchback,rwd,front,94.5,157.3,63.6,55.5,1918,ohc,four,92,2bbl,2.98,3.31,9.4,72,5800,33,35,6250
+302,-1,toyota bralto,diesel,std,four,sedan,fwd,front,93.7,157.1,63.8,55.7,1899,ohc,four,92,idi,3.03,3.17,22.32,50,4150,47,53,6500
+303,0,toyota bralto,gas,std,four,hatchback,fwd,front,98.8,168.9,63.8,55.7,1946,ohc,four,90,2bbl,3.08,3.0,8.5,62,5500,31,37,6550
+304,-1,toyota bralto,gas,std,four,wagon,fwd,front,103.5,179.7,65.6,57.5,2736,ohc,four,141,2bbl,3.66,3.32,8.5,95,5000,24,29,7650
+305,1,toyota bralto,gas,std,two,hardtop,rwd,front,95.7,172.4,63.8,55.1,2255,ohc,four,98,mpfi,3.2,3.0,9.34,101,5400,25,32,8250
+306,2,toyota bralto,gas,std,two,sedan,rwd,front,94.5,168.7,64.0,53.3,2328,dohc,four,110,mpfi,3.3,3.22,8.6,92,4500,26,33,8300
+307,1,toyota bralto,gas,std,two,convertible,rwd,front,97.0,172.4,65.4,54.1,2414,ohc,four,108,mpfi,3.25,3.21,9.0,95,5200,26,32,11150
+308,0,toyota bralto dl,gas,std,four,hatchback,fwd,front,95.3,166.3,64.4,56.1,2210,ohc,four,98,2bbl,3.08,3.28,9.0,69,4500,31,37,7800
+309,1,toyotta bralto dl,gas,std,four,sedan,fwd,front,95.7,168.8,65.4,53.0,2128,ohc,four,98,2bbl,3.05,3.38,9.5,84,5500,28,33,8300
+310,1,toyota bralto dl,gas,std,two,hatchback,rwd,front,94.5,169.0,65.0,49.7,2285,dohc,four,108,mpfi,3.47,2.81,9.4,114,5500,25,32,9250
+311,1,toyota bralto dl,gas,std,four,wagon,4wd,front,96.4,175.4,66.5,51.6,2312,ohc,four,108,2bbl,3.17,3.36,9.65,101,5000,28,33,10700
+312,-1,toyota bralto gl,gas,std,four,sedan,fwd,front,97.3,175.6,65.5,56.7,2290,ohc,four,98,2bbl,3.06,3.32,9.0,69,5200,30,36,11550
+313,2,toyota bralto gl,gas,std,two,hatchback,rwd,front,101.2,172.6,66.9,54.3,2709,ohc,four,98,mpfi,3.36,2.76,8.69,102,5500,18,24,14200
+314,1,toyota cervane,gas,std,four,sedan,fwd,front,95.6,172.0,64.0,54.5,2007,ohc,four,97,mpfi,3.33,2.76,9.2,68,5000,31,36,6500
+315,2,toyota cervane,gas,std,four,hatchback,fwd,front,93.7,159.1,64.4,53.0,2019,ohc,four,122,mpfi,3.24,3.74,8.7,85,5250,31,37,6650
+316,3,toyota cervane,gas,std,two,hatchback,fwd,front,92.1,157.3,63.8,51.6,1981,ohc,four,97,2bbl,3.09,3.21,9.0,70,5500,28,34,6650
+317,0,toyota cervane,gas,std,four,wagon,fwd,front,107.9,173.5,66.5,56.1,2324,ohc,four,130,2bbl,3.26,3.85,9.0,88,5250,28,33,7800
+318,0,toyota cervane,gas,std,two,hardtop,rwd,front,96.5,173.6,64.8,52.6,2303,ohc,four,91,mpfi,3.62,2.22,9.5,70,5200,27,31,9950
+319,2,toyota cervane,gas,std,two,sedan,rwd,front,93.7,165.4,63.8,53.0,2324,ohc,four,108,2bbl,3.27,3.15,9.0,108,5500,24,30,10000
+320,0,toyota cervane,gas,std,two,convertible,rwd,front,96.5,172.0,65.4,54.2,2756,ohc,four,132,mpfi,3.63,3.24,8.7,114,5400,23,27,15750
+321,1,toyota cervane dl,gas,std,four,hatchback,fwd,front,99.8,172.0,65.0,55.1,2409,ohc,four,146,mpfi,3.49,3.84,8.1,92,5000,27,33,8200
+322,0,toyota cervane dl,gas,std,four,sedan,fwd,front,98.8,171.7,64.2,53.0,2395,ohc,four,141,2bbl,3.65,3.35,8.3,96,4800,26,32,8900
+323,3,toyota cervane dl,gas,std,two,hatchback,fwd,front,89.5,162.7,63.8,49.6,2042,ohc,four,110,2bbl,3.43,2.99,9.2,90,5100,27,33,9300
+324,1,toyota cervane dl,gas,std,four,wagon,rwd,front,97.2,175.6,66.5,52.5,3045,dohc,six,194,mpfi,3.36,3.78,9.4,160,5200,20,23,15600
+325,0,toyota cervane gl,gas,std,four,sedan,fwd,front,102.4,177.8,67.1,54.4,2712,ohc,four,122,2bbl,3.41,3.17,8.5,92,4500,24,29,13500
+326,3,toyota cervane gl,gas,std,two,hatchback,rwd,front,101.7,183.1,66.5,52.0,3130,ohc,four,121,mpfi,3.49,3.28,8.5,115,5500,17,21,16500
+327,0,toyota dorvik,diesel,std,four,hatchback,fwd,front,95.3,157.3,65.2,52.8,1989,ohc,four,97,idi,3.13,3.17,22.5,52,4150,46,52,6850
+328,0,toyota dorvik,gas,std,two,hatchback,rwd,front,93.1,164.5,63.8,50.8,2269,ohc,four,98,mpfi,3.37,2.7,9.0,84,4800,27,29,6900
+329,0,toyota dorvik,gas,std,four,sedan,fwd,front,101.5,171.7,63.8,56.3,2011,ohc,four,108,2bbl,3.18,3.42,9.4,82,5850,31,38,7600
+330,3,toyota dorvik,gas,std,four,wagon,4wd,front,93.1,157.9,63.8,50.5,2017,ohc,four,92,2bbl,3.51,2.4,9.04,84,5800,23,29,8000
+331,1,toyota dorvik,gas,std,two,sedan,rwd,front,98.3,176.2,66.0,52.5,2410,ohc,four,130,2bbl,3.56,3.09,9.2,101,5000,24,27,10050
+332,1,toyota dorvik,gas,std,two,hardtop,rwd,front,96.4,176.6,66.9,53.0,2652,ohc,four,92,mpfi,3.38,2.48,9.32,110,6000,23,30,11700
+333,0,toyota dorvik dl,gas,std,four,hatchback,fwd,front,94.9,157.3,64.0,52.2,1970,ohc,four,97,2bbl,3.09,3.19,8.0,69,5250,27,34,8300
+334,2,toyota dorvik dl,diesel,turbo,four,sedan,fwd,front,96.1,173.6,66.3,54.1,2660,ohc,four,110,idi,3.2,3.26,21.88,73,4800,31,36,8950
+335,1,toyota dorvik dl,gas,std,two,hatchback,rwd,front,96.3,171.7,65.4,54.3,2775,dohc,six,194,mpfi,3.35,3.6,8.5,152,4450,19,23,10750
+336,1,toyota dorvik gl,gas,std,four,sedan,rwd,front,104.9,177.8,66.5,53.0,3018,dohc,six,171,mpfi,3.24,3.46,8.7,121,5050,17,22,15850
+337,1,toyota dorvik gl,gas,std,two,hatchback,rwd,front,98.8,186.6,66.9,50.8,3135,ohc,four,146,mpfi,3.67,3.51,9.3,120,5150,19,26,16650
+338,1,Toyota elvek,gas,std,four,hatchback,fwd,front,95.9,169.0,65.2,54.1,2093,ohc,four,91,mpfi,3.2,2.81,9.0,68,5250,27,34,7100
+339,0,toyota elvek,gas,std,two,hatchback,fwd,front,97.2,166.8,63.8,55.7,2213,ohc,four,110,2bbl,3.15,3.41,8.5,69,5100,27,34,7150
+340,0,toyota elvek,gas,std,four,sedan,fwd,front,95.3,166.8,65.0,58.5,2128,ohc,four,103,mpfi,3.34,2.99,8.72,68,5000,31,37,7750
+341,2,toyota elvek,gas,std,four,wagon,rwd,front,96.5,168.9,65.6,50.8,2370,dohc,six,145,mpfi,3.08,3.34,9.0,116,5500,19,24,8150
+342,2,toyota elvek,gas,std,two,sedan,rwd,front,94.5,165.3,64.0,51.6,2326,dohc,four,130,mpfi,3.46,3.48,8.6,95,4800,24,30,10600
+343,1,toyota elvek,gas,std,two,hardtop,rwd,front,100.9,176.8,66.5,53.3,2725,ohc,four,103,mpfi,3.34,2.86,9.5,114,5250,24,28,11850
+344,1,toyota elvek dl,gas,std,four,hatchback,fwd,front,99.1,176.9,65.1,54.5,2403,ohc,four,120,2bbl,3.46,3.18,8.8,90,5500,24,29,8450
+345,1,Toyota elvek dl,gas,std,four,sedan,fwd,front,102.7,177.8,66.3,54.7,2265,ohc,four,109,mpfi,3.4,3.08,9.0,73,4800,28,34,10000
+346,0,toyota elvek dl,gas,std,two,hatchback,rwd,front,104.4,177.8,66.5,54.5,2579,dohc,four,146,mpfi,3.75,3.4,9.4,101,5000,27,32,12150
+347,1,toyota elvek gl,gas,std,four,sedan,rwd,front,101.2,176.2,66.8,52.0,2759,dohc,six,171,mpfi,3.44,3.04,9.0,160,5000,18,22,17100
+348,3,toyota elvek gl,gas,std,two,hatchback,rwd,front,95.9,176.2,66.5,50.2,3025,dohc,six,164,mpfi,3.1,3.6,9.4,152,5500,17,24,24250
+349,1,toyota farrol,gas,std,two,hatchback,fwd,front,93.7,157.3,63.8,52.8,2041,ohc,four,120,2bbl,3.32,3.43,8.7,70,4200,31,37,7300
+350,1,toyota farrol,diesel,std,four,hatchback,fwd,front,101.2,173.4,66.5,56.2,2278,ohc,four,108,idi,3.13,3.44,23.0,61,4200,38,43,7600
+351,1,toyota farrol,gas,std,four,sedan,fwd,front,97.2,174.6,65.4,56.2,2382,ohc,four,110,2bbl,3.24,3.35,9.4,82,5500,27,33,7950
+352,2,toyotta farrol,gas,std,four,wagon,4wd,front,95.7,169.0,65.5,50.8,2334,ohc,four,110,2bbl,3.2,3.54,8.6,90,5200,26,32,8250
+353,0,toyota farrol,gas,std,two,hardtop,rwd,front,97.2,188.8,66.5,55.5,3082,ohc,four,130,mpfi,3.58,3.28,8.5,111,5000,17,24,16000
+354,1,toyota farrol dl,gas,std,four,hatchback,fwd,front,96.5,171.9,65.4,54.7,2403,ohc,four,97,2bbl,3.29,2.83,9.0,90,5000,24,30,9550
+355,1,toyota farrol dl,diesel,turbo,four,sedan,fwd,front,95.7,167.5,65.6,52.0,2457,ohc,four,130,idi,3.43,3.53,21.0,69,4400,31,35,10300
+356,1,toyota farrol dl,gas,std,two,hatchback,rwd,front,94.5,171.7,65.6,50.8,3016,dohc,six,181,mpfi,3.3,3.5,8.8,121,5500,18,23,12200
+357,1,toyota gosta,gas,std,four,hatchback,fwd,front,95.7,159.1,64.0,56.2,2128,ohc,four,92,2bbl,3.06,3.2,8.7,69,5250,29,34,7650
+358,2,toyota gosta,gas,std,two,hatchback,rwd,front,93.7,157.8,64.8,50.6,2128,ohc,four,92,2bbl,3.0,3.19,9.3,95,6350,26,31,8200
+359,0,toyota gosta,diesel,std,four,sedan,fwd,front,100.4,168.8,65.2,52.8,2091,ohc,four,109,idi,3.18,3.39,23.0,56,4150,38,43,8200
+360,0,toyota gosta,gas,std,four,wagon,4wd,front,103.5,180.2,66.3,54.7,2387,ohc,four,97,2bbl,3.24,2.97,9.4,92,5500,27,31,9950
+361,0,toyota gosta,gas,std,two,hardtop,rwd,front,97.6,173.5,65.4,51.6,3139,ohc,four,146,mpfi,3.69,3.47,8.5,121,5500,19,24,17150
+362,3,toyota gosta dl,gas,std,four,hatchback,fwd,front,94.5,168.7,63.8,50.8,2368,ohc,four,97,mpfi,2.92,3.59,8.8,76,6000,21,28,9950
+363,3,toyotta gosta dl,gas,std,four,sedan,fwd,front,94.5,168.7,63.8,50.6,2282,ohc,four,109,mpfi,3.39,3.05,9.3,97,5400,23,31,10750
+364,0,toyota gosta dl,gas,std,two,hatchback,rwd,front,97.2,171.7,65.4,50.8,2911,dohc,six,164,mpfi,3.31,3.16,8.0,116,5000,19,22,12300
+365,0,volkswagen kestor,diesel,std,four,sedan,fwd,front,95.9,171.7,67.2,55.7,2246,ohc,four,109,idi,3.29,3.25,23.0,56,4150,38,42,7050
+366,0,volkswagen kestor,diesel,std,two,sedan,fwd,front,99.1,169.0,64.0,54.4,2128,ohc,four,97,idi,3.1,3.34,23.0,56,4800,45,50,8250
+367,0,volkswagen kestor,gas,std,four,wagon,fwd,front,96.3,172.4,63.8,52.0,2311,ohc,four,110,mpfi,3.21,3.44,8.5,85,5500,26,33,9050
+368,1,volkswagen kestor,gas,std,two,hatchback,fwd,front,104.3,180.2,68.4,54.9,2548,ohc,four,109,mpfi,3.35,3.06,9.0,103,5500,23,30,9250
+369,1,volkswagen kestor,gas,std,two,convertible,fwd,front,96.5,174.6,66.3,54.3,2503,ohc,four,146,mpfi,3.73,3.44,9.0,90,4400,24,30,12950
+370,2,volkswagen kestor dl,gas,std,four,sedan,fwd,front,94.5,168.8,64.0,52.6,2324,ohc,four,130,mpfi,3.45,3.53,9.0,84,5000,31,40,9300
+371,-1,volkswagen kestor gl,diesel,turbo,four,sedan,fwd,front,103.3,186.7,66.3,55.5,2802,ohc,four,130,idi,3.46,3.43,22.39,82,4150,31,37,11600
+372,1,volkswagen kestor gt,gas,std,four,sedan,fwd,front,100.4,177.8,68.3,52.5,3109,ohc,five,136,mpfi,3.11,3.61,8.8,155,5950,16,22,28600
+373,1,volkswagen lumbra,gas,std,four,sedan,fwd,front,95.7,167.3,64.4,52.6,1918,ohc,four,109,mpfi,3.18,3.49,9.6,70,5000,33,40,6700
+374,-1,volkswagen lumbra,diesel,std,two,sedan,fwd,front,104.3,171.7,63.8,56.7,2385,ohc,four,121,idi,3.13,3.9,22.77,60,4700,38,44,7150
+375,0,volkswagen lumbra,gas,std,four,wagon,fwd,front,95.7,170.7,65.2,54.5,2221,ohc,four,120,mpfi,3.62,2.93,9.0,86,4800,26,31,7750
+376,1,volkswagen lumbra,gas,std,two,hatchback,fwd,front,95.1,169.0,65.4,54.5,2282,ohc,four,121,mpfi,3.4,3.4,9.2,84,5500,26,30,8050
+377,1,volkswagen lumbra,gas,std,two,convertible,fwd,front,105.8,178.5,65.6,55.2,2410,ohc,four,122,mpfi,3.44,3.31,8.5,85,4500,27,33,9950
+378,0,volkswagen lumbra dl,diesel,turbo,four,sedan,fwd,front,98.4,167.2,67.7,56.4,2337,ohc,four,97,idi,2.96,3.47,23.0,68,4800,37,43,8500
+379,0,volkswagen lumbra gl,gas,std,four,sedan,fwd,front,97.2,175.6,65.5,53.0,2373,ohc,five,131,mpfi,3.19,3.27,9.4,113,5200,24,29,10250
+380,2,volkswagen lumbra gt,gas,std,four,sedan,fwd,front,112.8,198.9,68.4,54.9,2833,ohc,four,152,mpfi,3.52,4.12,9.05,105,4800,20,27,17200
+381,0,volkswagen pimbra,diesel,std,four,sedan,fwd,front,102.9,186.7,65.2,56.1,2388,ohc,four,97,idi,3.2,2.95,23.0,51,4150,46,52,7300
+382,1,volkswagen pimbra,gas,std,two,sedan,fwd,front,96.1,168.9,64.7,54.5,2027,ohc,four,109,mpfi,3.36,3.15,9.0,70,5200,26,30,8350
+383,1,volkswagen pimbra dl,gas,std,four,sedan,fwd,front,97.3,176.8,66.5,56.7,2370,ohc,four,134,mpfi,3.62,3.27,8.6,83,4200,27,34,9550
+384,0,volkswagen pimbra gl,diesel,turbo,four,sedan,fwd,front,98.8,172.1,66.2,54.3,2307,ohc,four,110,idi,3.11,3.55,22.78,92,4800,33,39,11900
+385,3,volkswagen zelm,gas,std,four,sedan,fwd,front,87.6,157.3,63.8,50.5,2040,ohc,four,110,mpfi,3.2,3.44,8.76,82,5100,27,34,8200
+386,0,volkswagen zelm,gas,std,two,sedan,fwd,front,97.0,169.0,63.8,56.7,2446,ohc,four,97,mpfi,3.2,2.98,7.8,70,4800,26,33,10800
+387,-1,volkswagon zelm dl,gas,std,four,sedan,fwd,front,105.1,186.6,66.5,53.3,2804,ohc,four,141,mpfi,3.55,3.5,7.5,97,4750,23,29,10000
+388,0,volkswagon zelm gl,diesel,turbo,four,sedan,fwd,front,109.1,186.7,68.4,56.7,2953,ohc,four,140,idi,3.61,3.36,22.67,92,5200,30,33,14950
+389,3,volvo skarn,gas,std,four,sedan,rwd,front,93.7,170.7,65.2,52.6,2145,ohc,four,122,mpfi,3.89,2.53,9.3,74,4800,28,34,7600
+390,1,volvo skarn,gas,std,four,wagon,rwd,front,109.1,199.2,67.2,54.5,3085,ohc,four,122,mpfi,3.58,2.94,9.0,70,4200,21,27,16500
+391,0,volvo skarn dl,gas,std,four,sedan,rwd,front,99.1,181.7,65.4,55.6,3152,ohc,four,152,mpfi,3.73,3.4,7.6,101,5000,21,28,16100
+392,1,volvo skarn dl,gas,std,four,wagon,rwd,front,109.1,192.7,70.3,55.5,3718,ohc,four,156,mpfi,3.85,3.47,8.09,155,5300,16,22,23800
+393,-1,volvo skarn gl,diesel,turbo,four,sedan,rwd,front,113.9,188.8,68.4,59.1,3230,ohc,six,181,idi,3.4,3.32,21.0,116,4800,24,24,17500
+394,2,volvo skarn gt,gas,std,four,sedan,rwd,front,98.4,176.6,67.9,54.4,3026,ohc,four,110,mpfi,3.22,3.42,8.4,116,5500,17,23,18400
+395,1,volvo skarn sport,gas,turbo,four,sedan,rwd,front,105.8,198.9,68.3,51.5,3692,ohc,four,152,mpfi,3.83,3.33,7.5,183,5200,15,18,22650
+396,0,volvo skarn touring,gas,turbo,four,sedan,rwd,front,115.6,202.8,71.4,56.3,3925,ohc,four,122,mpfi,3.75,2.65,7.5,162,4800,14,21,35950
+397,2,volvo tovik,gas,std,four,sedan,rwd,front,102.4,186.6,68.8,55.7,2475,ohc,four,121,mpfi,3.47,3.18,9.4,111,5500,26,32,10350
+398,3,volvo tovik,gas,std,four,wagon,rwd,front,99.4,183.5,66.5,54.7,2410,ohc,four,97,mpfi,3.27,2.98,9.4,86,6000,24,31,17450
+399,-1,volvo tovik dl,gas,turbo,four,sedan,rwd,front,105.8,176.8,66.5,57.0,2846,ohc,four,132,mpfi,3.72,3.11,7.73,155,5500,19,21,16450
+400,1,volvo tovik dl,gas,turbo,four,wagon,rwd,front,107.9,190.9,68.4,56.6,3086,ohc,four,122,mpfi,3.57,3.11,9.0,160,5500,17,23,24050
+401,0,volvo tovik gl,gas,std,four,sedan,rwd,front,97.3,186.6,64.5,54.5,2932,ohc,four,108,mpfi,3.65,2.59,9.0,97,5000,19,25,18150
+402,1,volvo tovik gt,gas,std,four,sedan,rwd,front,104.3,192.7,71.7,54.1,3501,ohcv,six,209,mpfi,3.69,3.21,9.0,161,5500,17,19,21300
+403,3,volvo tovik sport,gas,std,four,sedan,rwd,front,101.2,188.8,66.5,53.0,3286,ohcv,six,173,mpfi,3.38,3.19,9.2,160,5500,16,22,28650
+404,3,volvo ulvaro,gas,turbo,four,sedan,rwd,front,96.1,175.4,66.3,53.7,2456,ohc,four,120,mpfi,3.45,3.25,9.4,125,5200,19,24,15550
+405,2,volvo ulvaro,gas,std,four,wagon,rwd,front,102.5,184.0,66.7,54.3,3139,ohc,four,146,mpfi,3.78,3.16,7.2,120,4800,17,24,18350
+406,3,volvo ulvaro dl,gas,turbo,four,sedan,rwd,front,101.2,183.5,67.7,52.8,3128,ohc,four,120,mpfi,3.5,3.05,8.4,175,5200,17,22,17450
+407,-1,volvo ulvaro dl,gas,turbo,four,wagon,rwd,front,105.8,193.0,68.4,56.1,3696,ohc,four,156,mpfi,3.78,3.59,8.5,175,4800,19,22,28150
+408,1,volvo ulvaro gl,gas,turbo,four,sedan,rwd,front,104.3,187.2,67.3,54.5,3765,ohc,four,156,mpfi,3.94,3.31,7.0,152,4150,16,21,18400
+409,0,volvo ulvaro gt,gas,std,four,sedan,rwd,front,107.9,187.9,67.2,56.7,2949,ohc,four,110,mpfi,3.9,2.3,9.4,110,5200,20,26,21450
+410,0,volvo ulvaro sport,diesel,turbo,four,sedan,rwd,front,114.2,199.3,71.5,56.6,3861,ohc,six,181,idi,3.36,3.38,21.0,116,4150,17,19,35050

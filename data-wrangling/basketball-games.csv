@@ -1,0 +1,33 @@
+game_id,game_date,team,opponent,venue,field_goal_points,free_throw_points,team_points,opponent_points,result
+CBL-001,2025-11-04,Quillport Kestrels,Eastmarrow Herons,home,78,24,102,101,W
+CBL-002,2025-11-10,Quillport Kestrels,Ashcombe Lanterns,home,104,11,115,103,W
+CBL-003,2025-11-13,Quillport Kestrels,Drellford Anvils,away,71,18,89,98,L
+CBL-004,2025-11-19,Quillport Kestrels,Brindle Bay Otters,home,75,14,89,100,L
+CBL-005,2025-11-24,Quillport Kestrels,Eastmarrow Herons,away,101,19,120,115,W
+CBL-006,2025-11-27,Quillport Kestrels,Ashcombe Lanterns,home,96,18,114,104,W
+CBL-007,2025-11-30,Quillport Kestrels,Ironvale Bison,home,89,23,112,107,W
+CBL-008,2025-12-04,Quillport Kestrels,Ashcombe Lanterns,home,78,15,93,105,L
+CBL-009,2025-12-10,Quillport Kestrels,Fennick Falls Foxes,home,68,24,92,86,W
+CBL-010,2025-12-16,Quillport Kestrels,Ashcombe Lanterns,home,74,17,91,92,L
+CBL-011,2025-12-21,Quillport Kestrels,Corvane Comets,home,90,23,113,108,W
+CBL-012,2025-12-26,Quillport Kestrels,Ironvale Bison,home,80,21,101,100,W
+CBL-013,2026-01-01,Quillport Kestrels,Brindle Bay Otters,home,73,17,90,93,L
+CBL-014,2026-01-07,Quillport Kestrels,Ashcombe Lanterns,away,96,24,120,114,W
+CBL-015,2026-01-10,Quillport Kestrels,Drellford Anvils,home,86,20,106,104,W
+CBL-016,2026-01-13,Quillport Kestrels,Eastmarrow Herons,home,81,20,101,93,W
+CBL-017,2026-01-17,Quillport Kestrels,Ironvale Bison,away,70,12,82,72,W
+CBL-018,2026-01-20,Quillport Kestrels,Drellford Anvils,home,118,12,130,120,W
+CBL-019,2026-01-26,Quillport Kestrels,Brindle Bay Otters,away,89,10,99,101,L
+CBL-020,2026-01-31,Quillport Kestrels,Corvane Comets,home,83,10,93,85,W
+CBL-021,2026-02-04,Quillport Kestrels,Corvane Comets,away,88,21,109,112,L
+CBL-022,2026-02-10,Quillport Kestrels,Fennick Falls Foxes,away,98,16,114,112,W
+CBL-023,2026-02-14,Quillport Kestrels,Drellford Anvils,away,69,11,80,95,L
+CBL-024,2026-02-18,Quillport Kestrels,Ironvale Bison,away,90,20,110,96,W
+CBL-025,2026-02-23,Quillport Kestrels,Corvane Comets,away,81,12,93,96,L
+CBL-026,2026-03-01,Quillport Kestrels,Brindle Bay Otters,home,74,10,84,98,L
+CBL-027,2026-03-04,Quillport Kestrels,Brindle Bay Otters,away,75,19,94,95,L
+CBL-028,2026-03-08,Quillport Kestrels,Eastmarrow Herons,away,76,19,95,93,W
+CBL-029,2026-03-14,Quillport Kestrels,Fennick Falls Foxes,away,67,12,79,80,L
+CBL-030,2026-03-18,Quillport Kestrels,Corvane Comets,away,88,11,99,106,L
+CBL-031,2026-03-23,Quillport Kestrels,Fennick Falls Foxes,away,100,19,119,118,W
+CBL-032,2026-03-28,Quillport Kestrels,Drellford Anvils,away,87,20,107,100,W
